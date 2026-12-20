@@ -1,0 +1,16 @@
+test_bad_contributions (test_attribution.Tests.test_bad_contributions) ... ok
+test_cost_free (test_attribution.Tests.test_cost_free) ... ok
+test_daily_identity (test_attribution.Tests.test_daily_identity) ... ok
+test_factor_collapse (test_attribution.Tests.test_factor_collapse) ... ok
+test_linked_identity (test_attribution.Tests.test_linked_identity) ... ok
+test_negative_cost (test_attribution.Tests.test_negative_cost) ... ok
+test_reference (test_attribution.Tests.test_reference) ... ok
+test_returns (test_attribution.Tests.test_returns) ... ok
+test_rows (test_attribution.Tests.test_rows) ... ok
+test_same_return_limit (test_attribution.Tests.test_same_return_limit) ... ok
+test_targets (test_attribution.Tests.test_targets) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.237s
+
+OK
